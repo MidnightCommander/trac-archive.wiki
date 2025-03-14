@@ -1,0 +1,437 @@
+= Copied bugs from Savannah =
+
+[[click here|http://savannah.gnu.org/bugs/index.php?go_report=Apply&group=mc&func=browse&set=custom&msort=0&report_id=100&advsrch=0&status_id=1&resolution_id=0&assigned_to=0&category_id=0&history_search=0&history_field=0&history_event=modified&history_date_dayfd=25&history_date_monthfd=12&history_date_yearfd=2008&chunksz=50&spamscore=5&boxoptionwanted=1#options]] to see list of this bugs on Savannah.
+
+
+* #3836 
+** [[As Root, upon Exit, MC chmods /dev/null 600|http://savannah.gnu.org/bugs/?3836]] 
+** bug don't reproduce.
+
+* #5142 
+** [[mc's built-in samba library is out of date|http://savannah.gnu.org/bugs/?5142]]
+** https://github.com/MidnightCommander/mc/issues/1
+
+* #7936 
+** [[UTF-8 locales not supported|http://savannah.gnu.org/bugs/?7936]]
+** https://github.com/MidnightCommander/mc/issues/2
+
+* #8136 
+** [[VFS optimization request|http://savannah.gnu.org/bugs/?8136]]
+** https://github.com/MidnightCommander/mc/issues/3
+
+* #8158 
+** [[Incorrect sorting of localized filenames|http://savannah.gnu.org/bugs/?8158]]
+** https://github.com/MidnightCommander/mc/issues/4
+
+* #8977 
+** [[Development request: inserting a new directory entry inside the directory history list, not at the top|http://savannah.gnu.org/bugs/?8977]]
+** https://github.com/MidnightCommander/mc/issues/5
+
+* #9172 
+** [[mc lost 8-Bit Input|http://savannah.gnu.org/bugs/?9172]] 
+** bug don't reproduce.
+
+* #10508 
+** [[total ETA and speed for copy/move progress bars|http://savannah.gnu.org/bugs/?10508]]
+** https://github.com/MidnightCommander/mc/issues/6
+
+* #11951 
+** [[Show size of all files in directory|http://savannah.gnu.org/bugs/?11951]]
+** https://github.com/MidnightCommander/mc/issues/7
+
+* #11982 
+** [[Bad shell activity detection|http://savannah.gnu.org/bugs/?11982]]
+** https://github.com/MidnightCommander/mc/issues/8
+
+* #11984 
+** [[Child process signal handling|http://savannah.gnu.org/bugs/?11984]]
+** https://github.com/MidnightCommander/mc/issues/9
+
+* #12737 
+** [[Issues with Batch Operations|http://savannah.gnu.org/bugs/?12737]]
+** https://github.com/MidnightCommander/mc/issues/112
+
+* #12972 
+** [[copy from fish vfs stalls on symlinks|http://savannah.gnu.org/bugs/?12972]]
+** https://github.com/MidnightCommander/mc/issues/10
+
+* #13064 
+** [[Cannot change into directory a:foobar|http://savannah.gnu.org/bugs/?13064]]
+** https://github.com/MidnightCommander/mc/issues/11
+
+* #13091 
+** [[Open a symlink to edit when save, erase symlink and make a new file.|http://savannah.gnu.org/bugs/?13091]]
+** https://github.com/MidnightCommander/mc/issues/12
+
+* #13101 
+** [[Moving/copying single files to FTP VFS|http://savannah.gnu.org/bugs/?13101]]
+** https://github.com/MidnightCommander/mc/issues/13
+
+* #13112 
+** [[Behaviour has changed: File now ends up in the directory below "*".|http://savannah.gnu.org/bugs/?13112]]
+** https://github.com/MidnightCommander/mc/issues/14
+
+* #13143 
+** [["quick save" may clobber files|http://savannah.gnu.org/bugs/?13143]]
+** https://github.com/MidnightCommander/mc/issues/15
+
+* #13144 
+** [[c is _not_ c++|http://savannah.gnu.org/bugs/?13144]]
+** https://github.com/MidnightCommander/mc/issues/16
+
+* #13146 
+** [[make tabs and trailing spaces visible|http://savannah.gnu.org/bugs/?13146]]
+** https://github.com/MidnightCommander/mc/issues/113
+
+* #13395 
+** [[hide dotfiles in home directory|http://savannah.gnu.org/bugs/?13395]]
+** https://github.com/MidnightCommander/mc/issues/114
+
+* #13432 
+** [[ownership is not preserved when copying symlinks|http://savannah.gnu.org/bugs/?13432]]
+** https://github.com/MidnightCommander/mc/issues/17
+
+* #13711 
+** [[extend instead of removing selection|http://savannah.gnu.org/bugs/?13711]]
+** https://github.com/MidnightCommander/mc/issues/18
+
+* #13727 
+** [[recursive "are same file"|http://savannah.gnu.org/bugs/?13727]]
+** https://github.com/MidnightCommander/mc/issues/19
+
+* #13728 
+** [[superflous copying instead of moving|http://savannah.gnu.org/bugs/?13728]]
+** https://github.com/MidnightCommander/mc/issues/20
+
+* #13729 
+** [[ctrl-\ hotlist key won't work under tty<i>|http://savannah.gnu.org/bugs/?13729]]
+** https://github.com/MidnightCommander/mc/issues/21
+
+* #13730 
+** [[cons.saver lacking privileges |http://savannah.gnu.org/bugs/?13730]]
+** https://github.com/MidnightCommander/mc/issues/22
+
+* #13733 
+** [[escape key timeout stuff|http://savannah.gnu.org/bugs/?13733]]
+** https://github.com/MidnightCommander/mc/issues/23
+
+* #13735 
+** [[session management wanted|http://savannah.gnu.org/bugs/?13735]]
+** https://github.com/MidnightCommander/mc/issues/24
+
+* #13736 
+** [[redo wanted|http://savannah.gnu.org/bugs/?13736]]
+** https://github.com/MidnightCommander/mc/issues/25
+
+* #13737 
+** [[undo does not reset "modified" status|http://savannah.gnu.org/bugs/?13737]]
+** https://github.com/MidnightCommander/mc/issues/26
+
+* #13739 
+** [[undo grouping wanted|http://savannah.gnu.org/bugs/?13739]]
+** https://github.com/MidnightCommander/mc/issues/27
+
+* #13740 
+** [[syntax highlighting in viewer wanted|http://savannah.gnu.org/bugs/?13740]]
+** https://github.com/MidnightCommander/mc/issues/28
+
+* #13750 
+** [[restoring xterm window title on exit wanted|http://savannah.gnu.org/bugs/?13750]]
+** https://github.com/MidnightCommander/mc/issues/29
+
+* #13751 
+** [[support for x clipboard wanted|http://savannah.gnu.org/bugs/?13751]]
+** https://github.com/MidnightCommander/mc/issues/30
+
+* #13842 
+** [[should handle ansi escapes|http://savannah.gnu.org/bugs/?13842]]
+** https://github.com/MidnightCommander/mc/issues/31
+
+* #13953 
+** [[mc doesn't clean up tempfiles|http://savannah.gnu.org/bugs/?13953]]
+** https://github.com/MidnightCommander/mc/issues/32
+
+* #14913 
+** [[mc Select codepage with Ctrl+T don't work|http://savannah.gnu.org/bugs/?14913]]
+** https://github.com/MidnightCommander/mc/issues/115
+
+* #14976 
+** [[Error copying/moving files with particular names|http://savannah.gnu.org/bugs/?14976]]
+** https://github.com/MidnightCommander/mc/issues/33
+
+* #15057 
+** [[Feature request, please add support for dar archives|http://savannah.gnu.org/bugs/?15057]]
+** https://github.com/MidnightCommander/mc/issues/34
+
+* #15524 
+** [[2GB file size limit in fish|http://savannah.gnu.org/bugs/?15524]]
+** https://github.com/MidnightCommander/mc/issues/123
+
+* #15722 
+** [[Click View on a directory forgets to update the panel|http://savannah.gnu.org/bugs/?15722]]
+** https://github.com/MidnightCommander/mc/issues/35
+
+* #15749 
+** [[strange behavior with viewing files >2Gb|http://savannah.gnu.org/bugs/?15749]]
+** https://github.com/MidnightCommander/mc/issues/36
+
+* #15801 
+** [[infinite loop reading large directories via fish|http://savannah.gnu.org/bugs/?15801]]
+** https://github.com/MidnightCommander/mc/issues/116
+
+* #15809 
+** [[external editor does not write changes on remote file systems|http://savannah.gnu.org/bugs/?15809]]
+** https://github.com/MidnightCommander/mc/issues/37
+
+* #16008 
+** [[C-x i (info panel) returns to wrong directory|http://savannah.gnu.org/bugs/?16008]]
+** https://github.com/MidnightCommander/mc/issues/38
+
+* #16017 
+** [[viewer position from "find file" dialog vs. parsed files|http://savannah.gnu.org/bugs/?16017]]
+** https://github.com/MidnightCommander/mc/issues/39
+
+* #16029 
+** [[MC doesn't open if network gateway inaccessible.|http://savannah.gnu.org/bugs/?16029]]
+** https://github.com/MidnightCommander/mc/issues/40
+
+* #16176 
+** [[MC incorrectly completes directories with spaces|http://savannah.gnu.org/bugs/?16176]]
+** https://github.com/MidnightCommander/mc/issues/41
+
+* #16216 
+** [[smbfs performance suffers badly if no username is specified in the URL|http://savannah.gnu.org/bugs/?16216]]
+** https://github.com/MidnightCommander/mc/issues/42
+
+* #16256 
+** [[[ENHANCEMENT|http://savannah.gnu.org/bugs/?16256]] MC is slow when working with lots of files]
+** https://github.com/MidnightCommander/mc/issues/43
+
+* #16303 
+** [[[ENHANCEMENT|http://savannah.gnu.org/bugs/?16303]] More functionally u7z]
+** https://github.com/MidnightCommander/mc/issues/44
+
+* #16383 
+** [[Build system does not allow cross compiling|http://savannah.gnu.org/bugs/?16383]]
+** https://github.com/MidnightCommander/mc/issues/45
+
+* #16452 
+** [[mcedit forgets POSIX newline at end of file|http://savannah.gnu.org/bugs/?16452]]
+** https://github.com/MidnightCommander/mc/issues/46
+
+* #16757 
+** [[Environment variables in a subshell|http://savannah.gnu.org/bugs/?16757]]
+** https://github.com/MidnightCommander/mc/issues/47
+
+* #16908 
+** [[Missing manpage for the binary cons.saver|http://savannah.gnu.org/bugs/?16908]]
+** https://github.com/MidnightCommander/mc/issues/48
+
+* #16910 
+** [[Reassigned item: putty and other terminals|http://savannah.gnu.org/bugs/?16910]]
+** https://github.com/MidnightCommander/mc/issues/49
+
+* #17269 
+** [[localized headers in .mc/history|http://savannah.gnu.org/bugs/?17269]]
+** https://github.com/MidnightCommander/mc/issues/50
+
+* #17376 
+** [[Copying files to the FISH VFS does not syncronize timestamps|http://savannah.gnu.org/bugs/?17376]]
+** https://github.com/MidnightCommander/mc/issues/51
+
+* #17822 
+** [[consecutive resize events not handled correctly|http://savannah.gnu.org/bugs/?17822]]
+** https://github.com/MidnightCommander/mc/issues/117
+
+* #17823 
+** [[hint changed when the window is resized|http://savannah.gnu.org/bugs/?17823]]
+** https://github.com/MidnightCommander/mc/issues/52
+
+* #18042 
+** [[cannot specify port number in shell link|http://savannah.gnu.org/bugs/?18042]]
+** https://github.com/MidnightCommander/mc/issues/118
+
+* #18087 
+** [[fish when accessing hardlinks, will bail out|http://savannah.gnu.org/bugs/?18087]]
+** https://github.com/MidnightCommander/mc/issues/53
+
+* #18689 
+** [[Config checkboxes not acting on mouse click|http://savannah.gnu.org/bugs/?18689]]
+** https://github.com/MidnightCommander/mc/issues/54
+
+* #18695 
+** [[tab completion vs. spaces and escaping|http://savannah.gnu.org/bugs/?18695]]
+** https://github.com/MidnightCommander/mc/issues/55
+
+* #18877 
+** [[Change default copy configuration wanted|http://savannah.gnu.org/bugs/?18877]]
+** https://github.com/MidnightCommander/mc/issues/119
+
+* #18977 
+** [[Case insensetive search in mc doesn't work|http://savannah.gnu.org/bugs/?18977]]
+** https://github.com/MidnightCommander/mc/issues/56
+
+* #19072 
+** [[urar erroneously parses some winrar files containing UTF filenames|http://savannah.gnu.org/bugs/?19072]]
+** https://github.com/MidnightCommander/mc/issues/57
+
+* #19073 
+** [[bytes/count file meter in copy and move dialogs doesn't always work right|http://savannah.gnu.org/bugs/?19073]]
+** https://github.com/MidnightCommander/mc/issues/58
+
+* #19324 
+** [[Size of files not shown with full precision|http://savannah.gnu.org/bugs/?19324]]
+** https://github.com/MidnightCommander/mc/issues/59
+
+* #19325 
+** [["Show directory sizes" should be interruptible|http://savannah.gnu.org/bugs/?19325]]
+** https://github.com/MidnightCommander/mc/issues/60
+
+* #19326 
+** [[Misbehaving rectangular select in editor|http://savannah.gnu.org/bugs/?19326]]
+** https://github.com/MidnightCommander/mc/issues/61
+
+* #19328 
+** [[MC fail to notice when archive is replaced|http://savannah.gnu.org/bugs/?19328]]
+** https://github.com/MidnightCommander/mc/issues/62
+
+* #19329 
+** [[Search and replace misbehavior with regexps and lines>=1024 chars|http://savannah.gnu.org/bugs/?19329]]
+** https://github.com/MidnightCommander/mc/issues/63
+
+* #19334 
+** [[Error when copying symlink over SSH|http://savannah.gnu.org/bugs/?19334]]
+** Duplicate for https://github.com/MidnightCommander/mc/issues/10
+
+* #19344 
+** [[Listing mode dialog is too small (+patch to fix it)|http://savannah.gnu.org/bugs/?19344]]
+** https://github.com/MidnightCommander/mc/issues/64
+
+* #19361 
+** [[Pascal syntax highlighting update|http://savannah.gnu.org/bugs/?19361]]
+** https://github.com/MidnightCommander/mc/issues/65
+
+* #19436 
+** [[read (subshell_pty...): No such file or directory (2) on mc compiled with subshel|http://savannah.gnu.org/bugs/?19436]]
+** https://github.com/MidnightCommander/mc/issues/66
+
+* #19651 
+** [[x selection in editor|http://savannah.gnu.org/bugs/?19651]]
+** https://github.com/MidnightCommander/mc/issues/67
+
+* #19721 
+** [[Aborting a FISH file transfer still causes the FISH layer to consume the whole file|http://savannah.gnu.org/bugs/?19721]]
+** https://github.com/MidnightCommander/mc/issues/68
+
+* #19757 
+** [[Bad regexp search in editor (" $")|http://savannah.gnu.org/bugs/?19757]]
+** https://github.com/MidnightCommander/mc/issues/69
+
+* #20182 
+** [[enter vfs with cmdline buffer|http://savannah.gnu.org/bugs/?20182]]
+** https://github.com/MidnightCommander/mc/issues/70
+
+* #20184 
+** [[Skip vs. Abort on multi-file/dir operation|http://savannah.gnu.org/bugs/?20184]]
+** https://github.com/MidnightCommander/mc/issues/71
+
+* #20739 
+** [[compare files command would be nice to have in mc|http://savannah.gnu.org/bugs/?20739]]
+** https://github.com/MidnightCommander/mc/issues/120
+
+* #20978 
+** [["the shell is already running a command"|http://savannah.gnu.org/bugs/?20978]]
+** Duplicate for https://github.com/MidnightCommander/mc/issues/8
+
+* #21030 
+** [["preserve Attributes" unchecked, but chmod errors still there|http://savannah.gnu.org/bugs/?21030]]
+** https://github.com/MidnightCommander/mc/issues/72
+
+* #21211 
+** [[';' separated UNIX commands started from cd|http://savannah.gnu.org/bugs/?21211]]
+** https://github.com/MidnightCommander/mc/issues/73
+
+* #21247 
+** [[If you run without mouse support (mc -d), mc doesn't detect resizes.|http://savannah.gnu.org/bugs/?21247]]
+** https://github.com/MidnightCommander/mc/issues/74
+
+* #21337 
+** [[mc-4.6.1 will not compile using --with-screen=mcslang on Mac OS X|http://savannah.gnu.org/bugs/?21337]]
+** https://github.com/MidnightCommander/mc/issues/75
+
+* #21524 
+** [[Dangerous unpacking (disk full is not reported, unpacked files become corrupt)|http://savannah.gnu.org/bugs/?21524]]
+** https://github.com/MidnightCommander/mc/issues/76
+
+* #21528 
+** [[Please support IPv6|http://savannah.gnu.org/bugs/?21528]]
+** https://github.com/MidnightCommander/mc/issues/121
+
+* #21692 
+** [[fish copies files to tmp before transfer -> fails with low disk space|http://savannah.gnu.org/bugs/?21692]]
+** https://github.com/MidnightCommander/mc/issues/77
+
+* #21873 
+** [[Rename norwegian locale/translation|http://savannah.gnu.org/bugs/?21873]]
+** Fixed
+
+* #22178 
+** [[Alt_O on '..' should open lower directory|http://savannah.gnu.org/bugs/?22178]]
+** https://github.com/MidnightCommander/mc/issues/78
+
+* #22300 
+** [[Hang on directory change when not run as root|http://savannah.gnu.org/bugs/?22300]]
+** https://github.com/MidnightCommander/mc/issues/79
+
+* #22506 
+** [[chown editor usability improvement suggestions|http://savannah.gnu.org/bugs/?22506]]
+** https://github.com/MidnightCommander/mc/issues/80
+
+* #22980 
+** [[UI moves out of range|http://savannah.gnu.org/bugs/?22980]]
+** https://github.com/MidnightCommander/mc/issues/122
+
+* #23008 
+** [[can't access files on ftp starting with space|http://savannah.gnu.org/bugs/?23008]]
+** https://github.com/MidnightCommander/mc/issues/81
+
+* #23512 
+** [["save as" retains mode|http://savannah.gnu.org/bugs/?23512]]
+** https://github.com/MidnightCommander/mc/issues/82
+
+* #23513 
+** [[need read-only mode|http://savannah.gnu.org/bugs/?23513]]
+** https://github.com/MidnightCommander/mc/issues/83
+
+* #23750 
+** [[cannot copy out files from iso9660 vfs|http://savannah.gnu.org/bugs/?23750]]
+** obsoleted by 
+** [[File names not correctly handled in iso9660 vfs|http://savannah.gnu.org/bugs/?23753]]
+
+* #23753 
+** [[File names not correctly handled in iso9660 vfs|http://savannah.gnu.org/bugs/?23753]]
+** https://github.com/MidnightCommander/mc/issues/84
+
+* #23849 
+** [[Tabs are replaced with dashes, making edit difficult to use|http://savannah.gnu.org/bugs/?23849]]
+** https://github.com/MidnightCommander/mc/issues/85
+
+* #24038 
+** [[slow starting of mc|http://savannah.gnu.org/bugs/?24038]]
+** https://github.com/MidnightCommander/mc/issues/86
+
+* #24039 
+** [[SSH file transfer crashes after first file.|http://savannah.gnu.org/bugs/?24039]]
+** https://github.com/MidnightCommander/mc/issues/87
+
+* #24308 
+** [[Integration of SMB-Share-Browsing|http://savannah.gnu.org/bugs/?24308]]
+** https://github.com/MidnightCommander/mc/issues/88
+
+* #24808 
+** [[mc shows wrong metadata for ".." directory|http://savannah.gnu.org/bugs/?24808]]
+** https://github.com/MidnightCommander/mc/issues/89
+
+* #24906 
+** [[Can't parse unified diff header, occurence of /^---/|http://savannah.gnu.org/bugs/?24906]]
+** https://github.com/MidnightCommander/mc/issues/90
