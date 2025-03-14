@@ -217,9 +217,8 @@ ideas still waiting for their implementation.
     several kill operations in a row (C-k, M-d, etc).
 
  * In learn keys, warn the user if he is trying to
-    i) define a same sequence as an already defined (if the keycode differs)
-    ii) define a sequence, which is a prefix of other longer and already
-        defined sequence
+ ## define a same sequence as an already defined (if the keycode differs)
+ ## define a sequence, which is a prefix of other longer and already defined sequence
 
 === Configuration ===
 
