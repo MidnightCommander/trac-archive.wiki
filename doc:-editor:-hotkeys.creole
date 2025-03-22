@@ -1,11 +1,8 @@
 = Hotkeys for editor =
 
-See [wiki:doc/common/hotkeys commons] for work with hotkeys
-
 == Related pages ==
 
 * [wiki:doc/filePanels/hotkeys hotkeys for panels]
-* [wiki:doc/viewer/hotkeys hotkeys for viewer]
 
 == Hotkeys ==
 
