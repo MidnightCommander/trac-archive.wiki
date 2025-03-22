@@ -29,4 +29,4 @@ If you use another language - please read manual for etags/ctags tools.
 For jump to definition (find tag) you need position cursor at end of the word and press M-Enter.
 You should press enter in dialog to go to. To go back press M-'-', to go forward - M-'='.
 
-* See also [wiki:doc/editor/hotkeys Default hotkeys]
+* See also [[Default hotkeys|doc: editor: hotkeys]]
