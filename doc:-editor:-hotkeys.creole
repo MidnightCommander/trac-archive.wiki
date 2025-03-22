@@ -2,7 +2,7 @@
 
 == Related pages ==
 
-* [wiki:doc/filePanels/hotkeys hotkeys for panels]
+* [[hotkeys for panels|doc: filePanels: hotkeys]]
 
 == Hotkeys ==
 
