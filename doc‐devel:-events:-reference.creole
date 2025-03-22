@@ -1,0 +1,22 @@
+= Events reference =
+
+# "Core" (MCEVENT_GROUP_CORE)
+** "vfs_timestamp"
+** "vfs_print_message"
+** "help"
+** "suspend"
+** "background_parent_call"
+** "background_parent_call_string"
+** "clipboard_file_to_ext_clip"
+** "clipboard_text_to_file"
+** "clipboard_file_from_ext_clip"
+** "clipboard_text_from_file"
+# "Dialog" (MCEVENT_GROUP_DIALOG)
+** "history_load" (MCEVENT_HISTORY_LOAD)
+** "history_save" (MCEVENT_HISTORY_SAVE)
+# "DiffViewer" (MCEVENT_GROUP_DIFFVIEWER)
+# "Editor" (MCEVENT_GROUP_EDITOR)
+# "FileManager" (MCEVENT_GROUP_FILEMANAGER)
+** "update_panels"
+** "panel_save_curent_file_to_clip_file"
+# "Viewer" (MCEVENT_GROUP_VIEWER)
