@@ -58,5 +58,5 @@ Each keyboard shortcut for some ONE action is described on a new line. Below are
 == List of keyboard shortcuts ==
 
 * [wiki:ru/doc/filePanels/hotkeys For file panels]
-* [wiki:ru/doc/editor/hotkeys For editor].
+* [[doc: editor: hotkeys]]
 * [wiki:ru/doc/viewer/hotkeys For viewer].
