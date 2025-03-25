@@ -3,7 +3,7 @@
 |**Command**|**Action**|**Default hotkey**|
 |No-Command |Empty action| |
 |Ignore-Key|Empty action| |
-|!BackSpace|Deleting the character to the left of the cursor| |
+|BackSpace|Deleting the character to the left of the cursor| |
 |Delete| Deleting the character to the right of the cursor| |
 |Enter|New line| |
 |Page-Up|  move up by one page | |
