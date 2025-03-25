@@ -54,6 +54,8 @@ deprecated or future hot-keys
 
 |//Shift+F1//|Change directory to mount point for left panell (should work in further release).|
 |//Shift+F2//|Change directory to mount point for right panell (should work in further release).|
+|//Shift+F3//|View file as raw (ignore extension)|
+|//Shift+F4//|Create new file|
 
 ----
 
