@@ -1,6 +1,6 @@
-== Describe options of ini-file ==
+= Describe options of ini-file =
 
-=== Editor options ===
+== Editor options ==
 
 **Section [Midnight-Commander]**
 
