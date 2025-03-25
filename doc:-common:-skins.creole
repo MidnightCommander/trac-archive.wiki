@@ -1,4 +1,3 @@
-
 = Color schemes =
 
 Midnight Commander supports color schemes. This allows to change the look of all elements of the program interface.
