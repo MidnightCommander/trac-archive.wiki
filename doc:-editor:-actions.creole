@@ -1,4 +1,4 @@
-==  Symbolic Action for redefine hotkeys ==
+=  Symbolic Action for redefine hotkeys =
 
 |**Command**|**Action**|**Default hotkey**|
 |No-Command |Empty action| |
