@@ -2,7 +2,8 @@
 
 == Similar pages ==
 
-* [[Editor hotkeys|doc: editor: hotkeys]]
+* [[doc: common: hotkeys]]
+* [[doc: editor: hotkeys]]
 
 == Hotkeys ==
 
