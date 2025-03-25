@@ -3,7 +3,7 @@
 == Related pages ==
 
 * [[doc: common: hotkeys]]
-* [[hotkeys for panels|doc: filePanels: hotkeys]]
+* [[doc: filePanels: hotkeys]]
 
 == Hotkeys ==
 
