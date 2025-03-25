@@ -1,4 +1,4 @@
-== Rules for target masks ==
+= Rules for target masks =
 
 For more flexible manupulations with files you may use rules for target masks:
 
@@ -8,7 +8,7 @@ For more flexible manupulations with files you may use rules for target masks:
 
 Symbol '\' used for escaping other special symbols. For example, '\\' mean backslash (\) and '\*' mean just asterisk (*).
 
-=== Examples ===
+== Examples ==
 
 For all examples we use example files:
 {{{
@@ -18,7 +18,7 @@ some_file1.gz
 some_file2.bz2
 }}}
 
-==== Example 1 ====
+=== Example 1 ===
  * 'Source mask:' is {{{*.tar.*}}}
  * 'To:' is {{{\1.t\2}}}
 
@@ -30,7 +30,7 @@ some_file1.gz
 some_file2.bz2
 }}}
 
-==== Example 2 ====
+=== Example 2 ===
  * 'Source mask:' is {{{?*}}}
  * 'To:' is {{{\1__\1\2}}}
 
