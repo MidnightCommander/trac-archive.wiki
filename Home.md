@@ -1,1 +1,1 @@
-Welcome to the trac-archive wiki!
+This is archived Trac wiki content. Some of it is outdated, but some of it still has real or historical value. It is best moved to our website or main repository. The best thing you can do to help us is to submit a quality pull request.
