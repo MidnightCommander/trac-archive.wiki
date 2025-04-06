@@ -1,6 +1,6 @@
 = Building binary packages for ALT Linux =
 
-The package format in ALT Linux is RPM. Thus, building an RPM package can be done in the same way as in any RPM-based Linux distribution. But like most distributions, ALT Linux has its own peculiarities. The main ones include:
+The package format of ALT Linux is RPM. Thus, building an RPM package can be done in the same way as in any RPM-based Linux distribution. But like most distributions, ALT Linux has its own peculiarities. The main ones include:
 
 * building packages as root is forbidden;
 * [[behavior of rpm itself|https://www.altlinux.org/RPM]];
@@ -73,11 +73,11 @@ After the build, the binary package will reside in the {{{%_rpmdir/%_arch}}} dir
 
 You can read about what hasher is, as well as how to install and configure it [[here|https://www.altlinux.org/Hasher]].
 
-The input for hasher is the apt package repository (local or remote) in which the build will be done, and the rpm package with the source code {{{mc-<version>.src.rpm}}}. Once hasher is configured with the desired repository, the build is performed with the command
+The input for hasher is the APT package repository (local or remote) in which the build will be done, and the RPM package with the source code {{{mc-<version>.src.rpm}}}. Once hasher is configured with the desired repository, the build is performed with the command
 
 {{{hsh --no-sisyphus-check --no-repackage-source ~/hasher mc-<version>.src.rpm}}}
 
-The {{{--no-sisyphus-check}}} key disables all checks that a package must pass when built for the Sisyphus repository. The {{{--no-repackage-source}}} key prevents the hasher from creating another {{{src.rpm}}}.
+The {{{--no-sisyphus-check}}} key disables all checks that a package must pass when built for the Sisyphus repository. The {{{--no-repackage-source}}} key prevents hasher from creating another {{{src.rpm}}}.
 
 Upon a successful build, the resulting packages will reside in {{{~/hasher/repo/%_arch/RPMS.hasher}}}, otherwise build errors will be displayed on stdout.
 
