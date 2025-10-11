@@ -4,7 +4,7 @@ For more flexible manupulations with files you may use rules for target masks:
 
  * \1..\9 transform into groups;
  * ${1}..${64} like previous;
- * \0 и ${0} transform into full source filename.
+ * \0 and ${0} transform into full source filename.
 
 Symbol '\' used for escaping other special symbols. For example, '\\' mean backslash (\) and '\*' mean just asterisk (*).
 
